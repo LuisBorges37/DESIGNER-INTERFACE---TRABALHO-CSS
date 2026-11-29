@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Uma galeria de fotografias e um formulário para compartilhar seu interesse."
+    >
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#17211d">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Galeria de fotos">
+    <meta
+      property="og:description"
+      content="Explore uma seleção de fotografias e entre em contato pelo formulário."
+    >
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"
+    >
+    <title>Galeria de fotos | Formulário e fotografias</title>
+    <link rel="stylesheet" href="trabalho.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#galeria">Galeria de fotos</a>
+      <nav aria-label="Navegação principal">
+        <ul class="navigation">
+          <li><a href="#formulario">Formulário</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="content-section form-section" id="formulario" aria-labelledby="titulo-formulario">
+        <div class="section-heading">
+          <p class="eyebrow">Entre em contato</p>
+          <h2 id="titulo-formulario">Formulário</h2>
+          <p>Preencha os campos para registrar seu interesse.</p>
+        </div>
+
+        <form class="contact-form">
+          <div class="form-row">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" required>
+          </div>
+
+          <div class="form-row">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+
+          <div class="form-row">
+            <label for="data">Data de nascimento</label>
+            <input id="data" name="data" type="date" required>
+          </div>
+
+          <div class="form-row">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto" required>
+              <option value="" selected disabled>Selecione uma opção</option>
+              <option value="duvida">Dúvida</option>
+              <option value="comentario">Comentário</option>
+              <option value="outro">Outro</option>
+            </select>
+          </div>
+
+          <fieldset class="form-row">
+            <legend>Como prefere receber uma resposta?</legend>
+            <div class="radio-options">
+              <label class="radio-option">
+                <input type="radio" name="contato" value="email" required>
+                E-mail
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="contato" value="telefone">
+                Telefone
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form-row">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit">Enviar</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="content-section gallery-section" id="galeria" aria-labelledby="titulo-galeria">
+        <div class="section-heading">
+          <p class="eyebrow">Seleção de imagens</p>
+          <h2 id="titulo-galeria">Galeria de fotos</h2>
+          <p>Uma seleção de paisagens e ambientes naturais.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img
+              src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+              alt="Lago cercado por montanhas e floresta"
+              width="900"
+              height="675"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption>Lago entre montanhas</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img
+              src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+              alt="Paisagem natural sob a luz do fim de tarde"
+              width="900"
+              height="675"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption>Luz de fim de tarde</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img
+              src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+              alt="Trilha entre árvores altas em uma floresta"
+              width="900"
+              height="675"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption>Trilha na floresta</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img
+              src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+              alt="Sol surgindo no horizonte sobre campos"
+              width="900"
+              height="675"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption>Sol no horizonte</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img
+              src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+              alt="Lago azul em um vale cercado por montanhas"
+              width="900"
+              height="675"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption>Vale e lago</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img
+              src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+              alt="Picos de montanhas sob um céu claro"
+              width="900"
+              height="675"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption>Picos de montanha</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+  </body>
+</html>
